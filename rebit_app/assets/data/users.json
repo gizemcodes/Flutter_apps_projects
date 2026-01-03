@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "email": "ali@test.com",
+    "password": "123456",
+    "name": "Ali Çelik",
+    "bio": "İkinci el teknoloji uzmanı",
+    "avatar": null,
+    "createdAt": "2024-01-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "email": "fatma@test.com",
+    "password": "123456",
+    "name": "Fatma Öztürk",
+    "bio": "Alışveriş tutkunuyum",
+    "avatar": null,
+    "createdAt": "2024-01-02T11:00:00.000Z"
+  }
+]

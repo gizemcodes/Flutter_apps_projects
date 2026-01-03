@@ -1,0 +1,38 @@
+name: nbr_app
+description: NBR event ticketing app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Modüller
+  core_module:
+    path: ../modules/core_module
+  event_module:
+    path: ../modules/event_module
+  favorites_module:
+    path: ../modules/favorites_module
+  calendar_module:
+    path: ../modules/calendar_module
+  rating_module:                      # YENİ
+    path: ../modules/rating_module
+  
+  # Paketler
+  cupertino_icons: ^1.0.2
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/data/

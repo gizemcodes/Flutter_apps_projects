@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Rock Festivali 2024",
+    "location": "İstanbul - Küçükçiftlik Park",
+    "date": "2026-07-15T19:00:00.000Z",
+    "category": "Konser",
+    "price": 450.0,
+    "availableTickets": 500,
+    "image": "https://via.placeholder.com/400x250/ff6b6b/ffffff?text=Rock+Festival",
+    "description": "Türkiye'nin en büyük rock festivalinde efsane gruplar bir arada!"
+  },
+  {
+    "id": 2,
+    "title": "Caz Gecesi",
+    "location": "İzmir - Açık Hava Tiyatrosu",
+    "date": "2026-06-20T20:30:00.000Z",
+    "category": "Konser",
+    "price": 250.0,
+    "availableTickets": 200,
+    "image": "https://via.placeholder.com/400x250/4ecdc4/ffffff?text=Jazz+Night",
+    "description": "Dünyaca ünlü caz sanatçıları İzmir'de buluşuyor."
+  },
+  {
+    "id": 3,
+    "title": "Stand-Up Gösterisi",
+    "location": "Ankara - Congresium",
+    "date": "2026-05-10T21:00:00.000Z",
+    "category": "Stand-Up",
+    "price": 180.0,
+    "availableTickets": 350,
+    "image": "https://via.placeholder.com/400x250/ffe66d/000000?text=Stand-Up",
+    "description": "Ünlü komedyenlerle kahkaha dolu bir gece!"
+  },
+  {
+    "id": 4,
+    "title": "Klasik Müzik Konseri",
+    "location": "İstanbul - Cemal Reşit Rey",
+    "date": "2026-04-25T19:30:00.000Z",
+    "category": "Klasik Müzik",
+    "price": 320.0,
+    "availableTickets": 150,
+    "image": "https://via.placeholder.com/400x250/a8e6cf/000000?text=Classical",
+    "description": "Borusan İstanbul Filarmoni Orkestrası ile unutulmaz bir gece."
+  },
+  {
+    "id": 5,
+    "title": "Elektronik Müzik Partisi",
+    "location": "Bodrum - Beach Club",
+    "date": "2026-08-05T22:00:00.000Z",
+    "category": "Parti",
+    "price": 550.0,
+    "availableTickets": 800,
+    "image": "https://via.placeholder.com/400x250/ff6b9d/ffffff?text=EDM+Party",
+    "description": "Dünyaca ünlü DJ'lerle sahilde efsane bir parti!"
+  }
+]

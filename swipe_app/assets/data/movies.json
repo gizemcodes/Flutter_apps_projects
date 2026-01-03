@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "director": "Christopher Nolan",
+    "year": 2010,
+    "genre": "Sci-Fi, Thriller",
+    "rating": 8.8,
+    "poster": "https://via.placeholder.com/300x450/1a1a1a/ffffff?text=Inception",
+    "description": "Rüyaların içine girerek fikir çalmaya çalışan bir hırsız, bu sefer bir fikir yerleştirme görevini üstlenir."
+  },
+  {
+    "id": 2,
+    "title": "The Shawshank Redemption",
+    "director": "Frank Darabont",
+    "year": 1994,
+    "genre": "Drama",
+    "rating": 9.3,
+    "poster": "https://via.placeholder.com/300x450/2a2a2a/ffffff?text=Shawshank",
+    "description": "Haksız yere hapse atılan bir bankacının hapishanede geçirdiği yıllar ve özgürlük mücadelesi."
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "director": "Christopher Nolan",
+    "year": 2008,
+    "genre": "Action, Crime",
+    "rating": 9.0,
+    "poster": "https://via.placeholder.com/300x450/3a3a3a/ffffff?text=Dark+Knight",
+    "description": "Batman, Joker'in Gotham'ı kaosa sürükleme planlarını durdurmaya çalışır."
+  },
+  {
+    "id": 4,
+    "title": "Pulp Fiction",
+    "director": "Quentin Tarantino",
+    "year": 1994,
+    "genre": "Crime, Drama",
+    "rating": 8.9,
+    "poster": "https://via.placeholder.com/300x450/4a4a4a/ffffff?text=Pulp+Fiction",
+    "description": "Los Angeles suç dünyasında geçen, birbirine bağlı hikayeler."
+  },
+  {
+    "id": 5,
+    "title": "Forrest Gump",
+    "director": "Robert Zemeckis",
+    "year": 1994,
+    "genre": "Drama, Romance",
+    "rating": 8.8,
+    "poster": "https://via.placeholder.com/300x450/5a5a5a/ffffff?text=Forrest+Gump",
+    "description": "Düşük IQ'ya sahip ama iyi kalpli bir adamın olağanüstü hayat hikayesi."
+  },
+  {
+    "id": 6,
+    "title": "The Matrix",
+    "director": "Wachowski Brothers",
+    "year": 1999,
+    "genre": "Sci-Fi, Action",
+    "rating": 8.7,
+    "poster": "https://via.placeholder.com/300x450/6a6a6a/ffffff?text=Matrix",
+    "description": "Bir bilgisayar programcısı, gerçekliğin aslında bir simülasyon olduğunu keşfeder."
+  },
+  {
+    "id": 7,
+    "title": "Interstellar",
+    "director": "Christopher Nolan",
+    "year": 2014,
+    "genre": "Sci-Fi, Drama",
+    "rating": 8.6,
+    "poster": "https://via.placeholder.com/300x450/7a7a7a/ffffff?text=Interstellar",
+    "description": "İnsanlığı kurtarmak için galaksiler arası bir yolculuğa çıkan astronotlar."
+  },
+  {
+    "id": 8,
+    "title": "Fight Club",
+    "director": "David Fincher",
+    "year": 1999,
+    "genre": "Drama",
+    "rating": 8.8,
+    "poster": "https://via.placeholder.com/300x450/8a8a8a/ffffff?text=Fight+Club",
+    "description": "Uykusuzluk çeken bir adam, gizemli bir sabun satıcısıyla yeraltı dövüş kulübü kurar."
+  }
+]

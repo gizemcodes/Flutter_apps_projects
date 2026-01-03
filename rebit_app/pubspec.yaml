@@ -1,0 +1,38 @@
+name: rebit_app
+description: ReBit marketplace app
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Modüller
+  core_module:
+    path: ../modules/core_module
+  marketplace_module:
+    path: ../modules/marketplace_module
+  favorites_module:
+    path: ../modules/favorites_module
+  offer_module:
+    path: ../modules/offer_module
+  rating_module:                      # YENİ
+    path: ../modules/rating_module
+  
+  # Paketler
+  cupertino_icons: ^1.0.2
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/data/

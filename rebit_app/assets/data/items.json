@@ -1,0 +1,70 @@
+[
+  {
+    "id": 1,
+    "title": "iPhone 12 Pro - 128GB",
+    "category": "Elektronik",
+    "price": 15000.0,
+    "condition": "İyi Durumda",
+    "location": "İstanbul, Kadıköy",
+    "sellerId": 1,
+    "images": [
+      "https://via.placeholder.com/400x300/007bff/ffffff?text=iPhone+12"
+    ],
+    "description": "Az kullanılmış, hiç çizik yok. Kutusunda satılacak.",
+    "createdAt": "2024-12-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "MacBook Air M1 - 256GB",
+    "category": "Elektronik",
+    "price": 22000.0,
+    "condition": "Çok İyi",
+    "location": "Ankara, Çankaya",
+    "sellerId": 2,
+    "images": [
+      "https://via.placeholder.com/400x300/6c757d/ffffff?text=MacBook+Air"
+    ],
+    "description": "1 yıllık kullanım, gayet temiz. Apple Care garantisi var.",
+    "createdAt": "2024-12-05T14:30:00.000Z"
+  },
+  {
+    "id": 3,
+    "title": "Sony PlayStation 5",
+    "category": "Oyun Konsolu",
+    "price": 18000.0,
+    "condition": "Sıfır Gibi",
+    "location": "İzmir, Bornova",
+    "sellerId": 1,
+    "images": ["https://via.placeholder.com/400x300/28a745/ffffff?text=PS5"],
+    "description": "3 ay kullanıldı, ekstra 2 kol hediye.",
+    "createdAt": "2024-12-10T16:00:00.000Z"
+  },
+  {
+    "id": 4,
+    "title": "Samsung Galaxy Watch 5",
+    "category": "Aksesuar",
+    "price": 3500.0,
+    "condition": "İyi Durumda",
+    "location": "Bursa, Nilüfer",
+    "sellerId": 2,
+    "images": [
+      "https://via.placeholder.com/400x300/dc3545/ffffff?text=Galaxy+Watch"
+    ],
+    "description": "6 ay kullanıldı, kayışı yeni.",
+    "createdAt": "2024-12-12T09:15:00.000Z"
+  },
+  {
+    "id": 5,
+    "title": "Canon EOS 2000D Fotoğraf Makinesi",
+    "category": "Kamera",
+    "price": 12000.0,
+    "condition": "Çok İyi",
+    "location": "İstanbul, Beşiktaş",
+    "sellerId": 1,
+    "images": [
+      "https://via.placeholder.com/400x300/ffc107/000000?text=Canon+EOS"
+    ],
+    "description": "18-55mm lens ile birlikte. Çok az kullanıldı.",
+    "createdAt": "2024-12-15T11:45:00.000Z"
+  }
+]

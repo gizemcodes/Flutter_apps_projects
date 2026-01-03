@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "email": "ahmet@test.com",
+    "password": "123456",
+    "name": "Ahmet Yılmaz",
+    "bio": "Film tutkunuyum",
+    "avatar": null,
+    "createdAt": "2024-01-01T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "email": "ayse@test.com",
+    "password": "123456",
+    "name": "Ayşe Demir",
+    "bio": "Bilim kurgu severim",
+    "avatar": null,
+    "createdAt": "2024-01-02T11:00:00.000Z"
+  }
+]
